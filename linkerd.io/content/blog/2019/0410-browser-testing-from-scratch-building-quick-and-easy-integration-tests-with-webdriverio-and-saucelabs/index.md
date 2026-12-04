@@ -371,6 +371,6 @@ feel free to shoot me [a note on Twitter](https://twitter.com/CarolScottSF) or
 Want to learn more? We’d love to have you join our rapidly-growing community!
 Linkerd is [hosted on GitHub](https://github.com/linkerd/linkerd2), and we have
 a thriving community on [Slack](https://slack.linkerd.io),
-[Twitter](https://twitter.com/linkerd), and our
+[X](https://x.com/linkerd), and our
 [mailing lists](https://lists.cncf.io/g/cncf-linkerd-users). Come and join the
 fun!
