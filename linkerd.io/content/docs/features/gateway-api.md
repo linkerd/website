@@ -37,7 +37,7 @@ against the compatibility table:
 | ---------------- | --------------------------------- | ----------------- | ------------ |
 | 2.15 - 2.17      | 0.7 - 1.1.1                       | v1beta1           | v1alpha2     |
 | 2.18 - 2.19      | 1.1.1 - 1.2.1                     | v1                | v1           |
-| 2.20             | 1.2.1 - 1.5.1                     | v1                | v1           |
+| 2.20             | 1.2.1 - 1.6.2                     | v1                | v1           |
 
 {{< note >}}
 
@@ -64,7 +64,7 @@ by following the
 which is often as simple as:
 
 ```bash
-kubectl apply -f https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.5.1/standard-install.yaml
+kubectl apply -f https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.6.2/standard-install.yaml
 ```
 
 ## Note: Precursors to Gateway API-based configuration
