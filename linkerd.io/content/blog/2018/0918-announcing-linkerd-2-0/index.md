@@ -78,5 +78,5 @@ we’ll be expanding on those in the future.
 We’re tremendously excited about the future of Linkerd. This is still just the
 beginning. We’d love to have you join our rapidly-growing community! Linkerd 2.0
 is hosted on [GitHub](https://github.com/linkerd/linkerd2), and you can find us
-on [Slack](http://slack.linkerd.io), [Twitter](https://twitter.com/linkerd), and
+on [Slack](http://slack.linkerd.io), [X](https://x.com/linkerd), and
 the [mailing lists](https://lists.cncf.io/g/cncf-linkerd-users/topics).

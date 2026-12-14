@@ -24,7 +24,7 @@ params:
     - title: Twitter
       image: images/twitter.svg
       content: |-
-        Don’t forget to follow Linkerd on [Twitter](https://twitter.com/Linkerd)
+        Don’t forget to follow Linkerd on [X](https://x.com/linkerd)
         for the latest news and announcements.
     - title: GitHub
       image: images/github-repo.svg

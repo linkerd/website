@@ -277,9 +277,9 @@ to most loaded is computationally expensive, so Linkerd instead implements
 _power of two choices_ (P2C) load balancing. In this approach, we instead make
 each load balancing decision by picking the less loaded of two randomly-chosen
 available endpoints. Although it may seem counterintuitive, this has been
-[mathematically proven](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.57.4019&rep=rep1&type=pdf)
+[mathematically proven](https://www.eecs.harvard.edu/~michaelm/postscripts/mythesis.pdf)
 to be at least as effective at scale as always picking the least loaded, and it
-[avoids the problem of multiple load balancers all sending traffic to the least loaded replica, overloading it](https://www.nginx.com/blog/nginx-power-of-two-choices-load-balancing-algorithm/).
+[avoids the problem of multiple load balancers all sending traffic to the least loaded replica, overloading it](https://www.f5.com/company/blog/nginx/nginx-power-of-two-choices-load-balancing-algorithm).
 Also, this shortcut is significantly more efficient, making for a crucial
 difference in speed.
 
@@ -327,7 +327,7 @@ Linkerd is a community project and is hosted by the
 If you have feature requests, questions, or comments, we'd love to have you join
 our rapidly-growing community! Linkerd is hosted on
 [GitHub](https://github.com/linkerd/), and we have a thriving community on
-[Slack](https://slack.linkerd.io/), [Twitter](https://twitter.com/linkerd), and
+[Slack](https://slack.linkerd.io/), [X](https://x.com/linkerd), and
 the [mailing lists](/community/get-involved/). Come and join the fun!
 
 (Photo by
