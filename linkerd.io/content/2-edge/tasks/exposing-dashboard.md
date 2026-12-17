@@ -87,7 +87,6 @@ ingress:
   annotations:
     kubernetes.io/ingress.class: nginx
   path: /oauth2
-ingress:
   hosts:
     - linkerd.example.com
 ```
