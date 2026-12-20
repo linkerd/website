@@ -138,7 +138,7 @@ kubectl -n argocd port-forward svc/argocd-server 8080:443  \
 The Argo CD dashboard is now accessible at
 [https://localhost:8080](https://localhost:8080/), using the default `admin`
 username and
-[password](https://argoproj.github.io/argo-cd/getting_started/#4-login-using-the-cli).
+[password](https://argo-cd.readthedocs.io/en/stable/getting_started/#4-log-in-using-the-cli).
 
 {{< note >}}
 
@@ -161,8 +161,9 @@ argocd login 127.0.0.1:8080 \
 ## Configure project access and permissions
 
 Set up the `demo`
-[project](https://argoproj.github.io/argo-cd/user-guide/projects/) to group our
-[applications](https://argoproj.github.io/argo-cd/operator-manual/declarative-setup/#applications):
+[project](https://argo-cd.readthedocs.io/en/stable/user-guide/projects/)
+to group our
+[applications](https://argo-cd.readthedocs.io/en/stable/operator-manual/declarative-setup/#applications):
 
 ```sh
 kubectl apply -f gitops/project.yaml
@@ -194,7 +195,7 @@ kubectl apply -f gitops/main.yaml
 
 The "app of apps" pattern is commonly used in Argo CD workflows to bootstrap
 applications. See the Argo CD documentation for more
-[information](https://argoproj.github.io/argo-cd/operator-manual/cluster-bootstrapping/#app-of-apps-pattern).
+[information](https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/#app-of-apps-pattern-alternative).
 
 {{< /note >}}
 
