@@ -136,6 +136,12 @@ connection as opaque TCP, you must set the `config.linkerd.io/opaque-ports`
 annotation on the matching `EgressNetwork` resource. For more information, see
 [managing egress traffic](../tasks/managing-egress-traffic/).
 
+## Client address and identity on opaque ports
+
+For opaque TCP connections, the application does not get the client's address or
+identity from the proxy. To send them to the application, see
+[PROXY protocol](proxy-protocol/).
+
 ## Marking ports as skip ports
 
 Sometimes it is necessary to bypass the proxy altogether. In this case, you can
